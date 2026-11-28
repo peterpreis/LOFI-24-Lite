@@ -4,6 +4,8 @@ A light version of my film camera for old Android phones: **4 films** instead of
 
 **Download:** `LOFI24-Lite-1.29.apk` below. Android 4.1 and newer. Updates an older LOFI 24 Lite in place. If you have the older LoFi 24 (1.19 or earlier), uninstall it first (different signing key); prints in `DCIM` stay.
 
+**Tested on:** Galaxy S III mini (Android 4.1.2), Pixel 4a 5G (Android 14) and Pixel 10 (Android 16).
+
 ### New since 1.24
 - Auto white balance before the film look: no more cyan or green cast on some phones.
 - Every roll gets its own folder in `DCIM/LOFI 24/` — rolls loaded in the same minute no longer mix.
