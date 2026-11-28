@@ -44,7 +44,39 @@ This is a hobby project, and it gets better with every roll you shoot.
 |---|---|---|---|---|
 | ![](screenshots/01_my_rolls.png) | ![](screenshots/02_load_film.png) | ![](screenshots/03_viewfinder.png) | ![](screenshots/04_envelope.png) | ![](screenshots/05_album.png) |
 
+---
 
+## FAQ
+
+**Where do I see the photo I just took?**
+Nowhere — that's the point. Like a real film camera, you see your shots only after the roll is developed.
+
+**How do I rewind a roll before the last frame?**
+In the camera, press and hold the frame counter (bottom right) for 5 seconds. Or on **MY ROLLS**, long-press the roll in the camera → **Rewind & develop now**. A roll with no frames shot is simply taken out.
+
+**How long does developing take?**
+The lab needs **1 minute** after the roll is rewound (the envelope shows *READY IN 00:59*). Frames are developed in the background while you are still shooting, so on a recent phone the prints are usually ready right after that minute. A 2012 phone needs about a minute per frame, so a full roll can take a while longer — the envelope shows *PROCESSING 3 / 24* and *ALMOST THERE*.
+
+**Does it develop when the app is closed?**
+Developing runs while the app is open. If you close it, it simply continues the next time you open LOFI 24 Lite. Nothing is lost.
+
+**Can I have several rolls at once?**
+Yes. Load as many as you like and switch between them on **MY ROLLS** — each roll keeps its own frame count.
+
+**Where are my photos?**
+In the phone's gallery and in `DCIM/LOFI 24/`, one folder per roll. Or tap **SHARE** on MY ROLLS to get them over Wi-Fi on a computer: open the address or scan the QR code on a device in the same network.
+
+**The flash stays on for about a second. Is that normal?**
+Yes, on Android 9 and newer. The old camera API the app uses can't sync a real flash there, so it uses a short torch burst and lets the camera adjust.
+
+**How do I delete a roll?**
+Long-press its envelope on **MY ROLLS** → **Delete roll**. This also removes its prints from the phone.
+
+**Why only 4 films?**
+Lite has the 4 films I shoot with most. The full app, **LOFI LAB**, will add more films and Super 8 / VHS video.
+
+**Does it need internet or an account?**
+No. Everything happens on the phone.
 
 ---
 
