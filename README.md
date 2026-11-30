@@ -8,7 +8,7 @@ LOFI 24 Lite is a disposable film camera on your phone. You load a roll, shoot, 
 
 It's not a new idea. Disposable-camera apps and screenless cameras already exist. I just love DIY, and this one was vibe-coded with [Claude Code](https://claude.com/claude-code) on a 2012 Samsung Galaxy S III mini.
 
-**[⬇ Download LOFI24-Lite-1.29.apk](download/LOFI24-Lite-1.29.apk)**
+**[⬇ Download LOFI24-Lite-1.30.apk](download/LOFI24-Lite-1.30.apk)**
 
 ---
 
@@ -92,13 +92,13 @@ No. Everything happens on the phone.
 
 ## Install
 
-1. Download [`LOFI24-Lite-1.29.apk`](download/LOFI24-Lite-1.29.apk) to the phone (or copy it over USB).
+1. Download [`LOFI24-Lite-1.30.apk`](download/LOFI24-Lite-1.30.apk) to the phone (or copy it over USB).
 2. In **Settings → Security**, allow **Unknown sources**. On newer Android you'll be asked to allow installing from your browser or file manager.
 3. Open the APK and install. An older LOFI 24 Lite updates in place, your rolls stay.
 
 **Had the older LoFi 24 (1.19 or earlier)?** It was signed with a different key, so Android won't update it. Uninstall it first, then install the Lite. Prints already saved in `DCIM` stay on the phone; rolls still in the camera or at the lab are lost, so finish them first.
 
-Or with a computer: `adb install -r LOFI24-Lite-1.29.apk`
+Or with a computer: `adb install -r LOFI24-Lite-1.30.apk`
 
 ## Make it a one-app phone
 
